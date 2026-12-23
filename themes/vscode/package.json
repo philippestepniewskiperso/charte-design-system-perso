@@ -1,0 +1,27 @@
+{
+  "name": "charte-glacier",
+  "displayName": "Charte Glacier",
+  "description": "Thèmes clair et sombre de la charte Glacier.",
+  "version": "1.0.0",
+  "publisher": "philippestepniewskiperso",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Glacier jour",
+        "uiTheme": "vs",
+        "path": "./themes/glacier-jour.json"
+      },
+      {
+        "label": "Glacier nuit",
+        "uiTheme": "vs-dark",
+        "path": "./themes/glacier-nuit.json"
+      }
+    ]
+  }
+}

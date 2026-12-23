@@ -1,0 +1,39 @@
+/* Documents A4. S'utilise après ../web/charte.css. Toujours en clair : c'est du papier. */
+@page { size: A4; margin: 0; }
+html { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+body { background: var(--surface); font-size: 12pt; line-height: 1.42; }
+.page { width: 210mm; min-height: 297mm; margin: 24px auto; background: var(--papier); padding: 14mm 16mm 12mm; display: flex; flex-direction: column; }
+@media print { body { background: none; } .page { margin: 0; } }
+.page h1 { font-size: 43pt; line-height: 1.04; }
+.page h2 { font-size: 17pt; font-weight: 400; line-height: 1.3; }
+.page h3 { font-size: 14pt; font-weight: 500; }
+.ligne { display: flex; justify-content: space-between; gap: 16px; }
+
+.entete { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 7mm; }
+.entete p { font-size: 15pt; margin-top: 10px; }
+.entete img { width: 24mm; margin-right: -2.4mm; }
+.contacts { margin: 10px 0 8mm; }
+.colonnes { display: grid; grid-template-columns: 1fr 50mm; gap: 12mm; flex: 1; }
+/* Échelle d'altimètre : un grand trait tous les 5, repère orange sur le poste actuel. */
+.parcours { position: relative; margin-top: 12px; padding-left: 42px; display: flex; flex-direction: column; gap: 9mm; }
+.parcours::before { content: ""; position: absolute; left: 0; top: 8px; bottom: 0; width: 16px;
+  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='50'><path d='M0 1H16' stroke='%2317262c' stroke-width='1.5'/><path d='M0 11H9M0 21H9M0 31H9M0 41H9' stroke='%23a9c0c8'/></svg>") repeat-y; }
+.parcours::after { content: ""; position: absolute; left: 0; top: 7px; width: 22px; height: 4px; background: var(--accent); }
+.parcours p { margin-top: 4px; }
+.cote { display: flex; flex-direction: column; gap: 8mm; }
+.cote ul { list-style: none; margin: 6px 0 0; padding: 0; }
+.projets { margin-top: 8mm; }
+.projets h2 { margin: 12px 0; }
+.trois { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7mm; }
+article { break-inside: avoid; }
+
+.courrier { padding: 14mm 20mm 11mm; font-size: 12.5pt; line-height: 1.5; }
+.courrier h1 { font-size: 19pt; font-weight: 400; line-height: 1.3; letter-spacing: 0; margin: 7mm 0 8px; }
+.expediteur { display: flex; align-items: center; gap: 20px; line-height: 1.4; }
+.expediteur img { width: 16mm; }
+.expediteur strong { font-size: 15pt; font-weight: 500; }
+.destinataire { align-self: flex-end; width: 72mm; margin: 14mm 0 10mm; font-style: normal; }
+.corps { margin-top: 7mm; display: flex; flex-direction: column; gap: 16px; }
+.signature { margin-top: 15mm; font-weight: 500; }
+.pied { margin-top: auto; font-size: 12pt; color: var(--texte2); }
+.pied .ligne { margin-top: 10px; }

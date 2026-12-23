@@ -1,0 +1,20 @@
+# Généré par build.py. plt.style.use("chemin/vers/charte.mplstyle")
+font.family: sans-serif
+font.sans-serif: Jost, Futura, Century Gothic, DejaVu Sans
+figure.facecolor: ffffff
+axes.facecolor: ffffff
+axes.edgecolor: a9c0c8
+axes.labelcolor: 17262c
+axes.titlesize: 18
+axes.titlelocation: left
+axes.spines.top: False
+axes.spines.right: False
+axes.grid: True
+axes.grid.axis: y
+axes.axisbelow: True
+grid.color: cfdfe4
+text.color: 17262c
+xtick.color: 4d6771
+ytick.color: 4d6771
+lines.linewidth: 2
+axes.prop_cycle: cycler('color', ['36505a', 'ff6b3d', '7d98a1', '26694c', 'e0a526', 'a8263a'])

@@ -1,0 +1,69 @@
+{
+  "manifest_version": 3,
+  "name": "Charte Glacier",
+  "version": "1.0",
+  "theme": {
+    "colors": {
+      "frame": [
+        207,
+        223,
+        228
+      ],
+      "frame_inactive": [
+        238,
+        244,
+        246
+      ],
+      "toolbar": [
+        238,
+        244,
+        246
+      ],
+      "tab_text": [
+        23,
+        38,
+        44
+      ],
+      "tab_background_text": [
+        77,
+        103,
+        113
+      ],
+      "bookmark_text": [
+        23,
+        38,
+        44
+      ],
+      "toolbar_button_icon": [
+        54,
+        80,
+        90
+      ],
+      "omnibox_background": [
+        255,
+        255,
+        255
+      ],
+      "omnibox_text": [
+        23,
+        38,
+        44
+      ],
+      "ntp_background": [
+        238,
+        244,
+        246
+      ],
+      "ntp_text": [
+        23,
+        38,
+        44
+      ],
+      "ntp_link": [
+        178,
+        58,
+        20
+      ]
+    }
+  }
+}

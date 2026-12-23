@@ -1,0 +1,19 @@
+/* Généré par build.py. Tailwind 4 : importer après charte.css. */
+@theme inline {
+  --font-sans: var(--police);
+  --color-fond: var(--fond);
+  --color-papier: var(--papier);
+  --color-surface: var(--surface);
+  --color-filet: var(--filet);
+  --color-roche: var(--roche);
+  --color-texte: var(--texte);
+  --color-texte2: var(--texte2);
+  --color-trait: var(--trait);
+  --color-accent: var(--accent);
+  --color-sur-accent: var(--sur-accent);
+  --color-accent-texte: var(--accent-texte);
+  --color-ok: var(--ok);
+  --color-erreur: var(--erreur);
+  --color-attention: var(--attention);
+  --color-info: var(--info);
+}

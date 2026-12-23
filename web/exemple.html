@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>Charte Glacier, composants</title>
+<link rel="icon" href="../logo/icone.svg">
+<link rel="stylesheet" href="charte.css">
+<style>
+main { max-width: 1100px; margin: 0 auto; padding: 48px 24px; display: grid; gap: 40px; }
+.rang { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+.grille { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+.teintes { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); }
+.teintes div { height: 72px; }
+</style>
+</head>
+<body>
+<main>
+<h1>Charte Glacier</h1>
+<div class="teintes"><div style="background:var(--fond)"></div><div style="background:var(--surface)"></div><div style="background:var(--filet)"></div><div style="background:var(--roche)"></div><div style="background:var(--trait)"></div><div style="background:var(--texte)"></div><div style="background:var(--accent)"></div></div>
+<div class="filet"></div>
+<div class="grille">
+<section class="carte"><div class="rang" style="justify-content: space-between"><span>Salon</span><span class="etiquette">Confort</span></div><div class="chiffre">19,5°</div><p class="secondaire">Consigne 20°</p></section>
+<section class="carte"><label for="nom">Nom</label><input id="nom" value="Exemple"><p style="margin-top: 14px"><span class="ok">Tout va bien</span>, <span class="attention">à surveiller</span>, <span class="erreur">erreur</span></p></section>
+</div>
+<div class="rang"><button class="bouton">Enregistrer</button><button class="bouton discret">Annuler</button><button class="bouton" disabled>Indisponible</button><a href="#">Un lien</a></div>
+<table><thead><tr><th>Projet</th><th>Usage</th></tr></thead><tbody><tr><td>Maison</td><td>Chauffage et stores</td></tr><tr><td>Sous-titres</td><td>Recalage sur la voix</td></tr></tbody></table>
+</main>
+</body>
+</html>

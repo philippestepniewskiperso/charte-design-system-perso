@@ -1,0 +1,15 @@
+/* Généré par build.py. Tableau de bord > Général > CSS personnalisé. Client web seulement. */
+@import url("https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500&display=swap");
+html, body, .emby-input, .emby-textarea, .emby-select, .emby-button { font-family: Jost, Futura, 'Century Gothic', sans-serif; }
+h1, h2, h3, .sectionTitle { font-weight: 300; }
+html, body, .backgroundContainer, .dialog, .mainDrawer { background-color: #0f1a1f; color: #eef4f6; }
+.skinHeader-withBackground, .skinHeader.semiTransparent { background: #17262c; }
+.cardBox:not(.visualCardBox) .cardPadder, .visualCardBox, .paperList, .formDialogHeader, .formDialogFooter { background-color: #17262c; }
+.emby-input, .emby-textarea, .emby-select-withcolor { background: #23373f; border: 1px solid #36505a; color: #eef4f6; }
+.emby-input:focus, .emby-textarea:focus, .emby-select-withcolor:focus { border-color: #7d98a1 !important; }
+.raised { background: #23373f; color: #eef4f6; }
+.button-submit, .detailButton.btnPlay { background: #ff6b3d; color: #17262c; }
+.button-link, .navMenuOption-selected, .emby-tab-button-active { color: #ff9a78 !important; }
+.navMenuOption-selected { background: #23373f !important; }
+.itemProgressBarForeground, .mdl-slider-background-lower, .countIndicator, .playedIndicator { background-color: #ff6b3d; color: #17262c; }
+.secondaryText, .cardText-secondary, .fieldDescription { color: #a9c0c8; }
