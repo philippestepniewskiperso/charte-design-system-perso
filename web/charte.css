@@ -20,6 +20,7 @@
   --erreur: #a8263a;
   --attention: #7f5a0a;
   --info: #2b628c;
+  --cyan: #1f6673;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
@@ -39,6 +40,7 @@
     --erreur: #ff8f8f;
     --attention: #f2bf45;
     --info: #8fc4ea;
+    --cyan: #86cdd6;
   }
 }
 :root[data-theme="dark"] {
@@ -58,6 +60,7 @@
   --erreur: #ff8f8f;
   --attention: #f2bf45;
   --info: #8fc4ea;
+  --cyan: #86cdd6;
 }
 
 *, *::before, *::after { box-sizing: border-box; }

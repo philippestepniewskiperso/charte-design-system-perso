@@ -35,7 +35,7 @@ def contraste(a, b):
 
 def verifier():
     for nom, c in (("jour", J), ("nuit", N)):
-        for t in ("texte", "texte2", "accent_texte", "ok", "erreur", "attention", "info"):
+        for t in ("texte", "texte2", "accent_texte", "ok", "erreur", "attention", "info", "cyan"):
             for f in ("fond", "papier"):
                 assert contraste(c[t], c[f]) >= 4.5, f"{nom} : {t} sur {f} = {contraste(c[t], c[f]):.2f}"
         assert contraste(c["sur_accent"], c["accent"]) >= 4.5, nom
@@ -141,9 +141,19 @@ def homeassistant():
             "input-fill-color": c["surface"], "input-ink-color": c["texte"], "input-label-ink-color": c["texte2"],
             "switch-checked-color": c["accent"], "slider-color": c["accent"],
         }
+        # Couleurs nommées : HA (red-color), Mushroom (rgb-red) et cartes maison (carte-red).
+        noms = {"red": c["erreur"], "orange": c["accent_texte"], "deep-orange": c["accent_texte"], "amber": c["attention"],
+                "green": c["ok"], "cyan": c["cyan"], "teal": c["cyan"], "blue": c["info"], "indigo": c["trait"], "grey": c["texte2"]}
+        rgb = lambda h: ", ".join(str(int(h[i:i + 2], 16)) for i in (1, 3, 5))
+        for n, h in noms.items():
+            v |= {f"{n}-color": h, f"rgb-{n}": rgb(h), f"carte-{n}": h}
+        # Le mode « chauffe » remplit un grand bouton à icône blanche : pas d'orange en aplat.
+        v |= {"rgb-state-climate-heat": rgb(J["texte2"]), "state-climate-heat-color": J["texte2"],
+              "carte-allume": c["attention"] + ("33" if nuit else "24"), "carte-allume-fin": c["attention"] + "0a"}
         return "\n".join(f'      {k}: "{x}"' for k, x in v.items())
-    communs = {"ha-font-family-body": T["police"], "primary-font-family": T["police"], "paper-font-common-base_-_font-family": T["police"],
-               "ha-card-border-radius": "8px", "ha-card-border-width": "1px", "ha-card-box-shadow": "none"}
+    communs = {"ha-font-family-body": T["police"], "primary-font-family": T["police"], "paper-font-common-base_-_font-family": T["police"], "mdc-typography-font-family": T["police"], "ha-font-family-heading": T["police"],
+               "ha-card-border-radius": "8px", "ha-card-border-width": "1px", "ha-card-box-shadow": "none",
+               "carte-poids-chiffre": "300", "carte-poids-titre": "300", "mush-title-font-weight": "300", "mush-card-primary-font-weight": "500"}
     ecrire("homeassistant/charte-glacier.yaml", "# Généré par build.py. À copier dans config/themes/, puis action frontend.reload_themes.\n"
            "Charte Glacier:\n" + "\n".join(f'  {k}: "{v}"' for k, v in communs.items())
            + f"\n  modes:\n    light:\n{mode(J, False)}\n    dark:\n{mode(N, True)}")

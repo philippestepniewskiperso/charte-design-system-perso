@@ -16,4 +16,5 @@
   --color-erreur: var(--erreur);
   --color-attention: var(--attention);
   --color-info: var(--info);
+  --color-cyan: var(--cyan);
 }

@@ -15,7 +15,8 @@ export const charte = {
     "ok": "#26694c",
     "erreur": "#a8263a",
     "attention": "#7f5a0a",
-    "info": "#2b628c"
+    "info": "#2b628c",
+    "cyan": "#1f6673"
   },
   "nuit": {
     "fond": "#0f1a1f",
@@ -32,7 +33,8 @@ export const charte = {
     "ok": "#74cfa9",
     "erreur": "#ff8f8f",
     "attention": "#f2bf45",
-    "info": "#8fc4ea"
+    "info": "#8fc4ea",
+    "cyan": "#86cdd6"
   },
   "graphiques": [
     "#36505a",
