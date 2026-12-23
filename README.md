@@ -6,6 +6,17 @@ Mon design system perso, « Glacier » : des gris bleutés, un seul orange, la p
 
 `tokens.json` est la seule source. `python3 build.py` vérifie les contrastes et régénère tout le reste, sans dépendance.
 
+## Aperçu
+
+| Jour | Nuit |
+|---|---|
+| <img src="captures/web-jour.png" alt="Page d'exemple, version jour"> | <img src="captures/web-nuit.png" alt="Page d'exemple, version nuit"> |
+| <img src="fonds/bureau-jour.png" alt="Fond d'écran ordinateur, jour"> | <img src="fonds/bureau-nuit.png" alt="Fond d'écran ordinateur, nuit"> |
+
+| CV | Courrier |
+|---|---|
+| <img src="captures/cv.png" alt="Modèle de CV A4"> | <img src="captures/courrier.png" alt="Modèle de courrier A4"> |
+
 ## Contenu
 
 | Dossier | Contenu |
@@ -17,6 +28,7 @@ Mon design system perso, « Glacier » : des gris bleutés, un seul orange, la p
 | `themes/` | VS Code, terminal (iTerm2, Ghostty), Chrome, Jellyfin, Homepage, signature Gmail |
 | `fonds/` | Fonds d'écran téléphone, ordinateur, WhatsApp |
 | `logo/` | Logo détaillé, simplifié, de nuit, et icône |
+| `captures/` | Captures d'écran du README |
 | `skills/charte-perso/` | Skill pour agents de code |
 
 ## Installer
