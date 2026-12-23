@@ -42,14 +42,23 @@ def verifier():
 
 
 # ---------------------------------------------------------------- logo
-GRAS = "M20 108V60A40 40 0 0 1 100 60V108M26 98L60 48L94 98M60 48L67 68L59 84L65 108M12 108H108"
+# Arche, montagne et crevasse ; la pente gauche s'interrompt derrière la tour Perret.
+ARCHE = "M20 108V60A40 40 0 0 1 100 60V108M12 108H108"
+CREVASSE = "M60 48L67 68L59 84L65 108"
+GRAS = f"{ARCHE}M26 98L34.85 84.98M44.69 70.52L60 48L94 98{CREVASSE}"
+GRAS_SIMPLE = f"{ARCHE}M26 98L31.62 89.74M47.07 67.01L60 48L94 98{CREVASSE}"
 FIN = "M26 108V60A34 34 0 0 1 94 60V108M12 113H108"
+# Tour Perret (Grenoble) : socle, fût effilé à nervure, corniche, belvédère, lanterne, flèche.
+TOUR = ("M35 108V101H45V108M36.5 101L37.6 61.8M43.5 101L42.4 61.8M40 101V61.8M36.4 61.8H43.6"
+        "M37.6 61.8V54.8H42.4V61.8M38.7 54.8V49.9H41.3V54.8M40 49.9V38")
+TOUR_SIMPLE = "M34.15 108L36.75 61.8H43.25L45.85 108M40 61.8V38"
 
 
 def traces(encre, accent, simple=False, gras=None):
     e = gras or (5 if simple else 2)
     fin = "" if simple else f'<path d="{FIN}" stroke="{encre}" stroke-width="{e * .55:g}"/>'
-    return (f'<g fill="none" stroke-miterlimit="8">{fin}<path d="{GRAS}" stroke="{encre}" stroke-width="{e}"/>'
+    return (f'<g fill="none" stroke-miterlimit="8">{fin}<path d="{GRAS_SIMPLE if simple else GRAS}" stroke="{encre}" stroke-width="{e}"/>'
+            f'<path d="{TOUR_SIMPLE if simple else TOUR}" stroke="{encre}" stroke-width="{e * (.8 if simple else .75):g}"/>'
             f'<path d="M60 14V32" stroke="{accent}" stroke-width="{e}"/></g>')
 
 
@@ -163,7 +172,7 @@ def homeassistant():
 def vscode():
     js("themes/vscode/package.json", {
         "name": "charte-glacier", "displayName": "Charte Glacier", "description": "Thèmes clair et sombre de la charte Glacier.",
-        "version": "1.0.0", "publisher": "philippestepniewskiperso", "engines": {"vscode": "^1.80.0"}, "categories": ["Themes"],
+        "version": "1.0.0", "publisher": "philippestepniewskiperso", "license": "SEE LICENSE IN LICENSE", "engines": {"vscode": "^1.80.0"}, "categories": ["Themes"],
         "contributes": {"themes": [{"label": "Glacier jour", "uiTheme": "vs", "path": "./themes/glacier-jour.json"},
                                    {"label": "Glacier nuit", "uiTheme": "vs-dark", "path": "./themes/glacier-nuit.json"}]}})
     for nom, c, typ in (("jour", J, "light"), ("nuit", N, "dark")):

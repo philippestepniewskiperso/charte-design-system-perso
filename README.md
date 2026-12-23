@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="logo/arche.svg" width="112" alt="Logo : une montagne sous une arche">
+  <img src="logo/arche.svg" width="112" alt="Logo : une montagne et la tour Perret sous une arche">
 </p>
 
 <h1 align="center">Glacier</h1>

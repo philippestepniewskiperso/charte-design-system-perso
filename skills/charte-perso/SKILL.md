@@ -27,7 +27,7 @@ Dans un projet, copier les fichiers utiles : pas de dépendance vers ce repo à 
 2. **L'orange est rare.** Il marque l'action principale ou l'instant présent (heure actuelle, poste actuel). Jamais en décor ni en grand aplat. Texte sombre dessus, jamais blanc. Pour un texte orange, utiliser `accent_texte`.
 3. **Jost.** Grands titres et grands chiffres en 300, texte en 400, boutons et petits titres en 500. Pas de titres en capitales.
 4. **Le filet doublé** sépare les grandes parties. Un par écran ou presque.
-5. **Le logo reste petit et filaire.** `arche` à partir de 90 px environ, `arche-simple` en dessous, `-nuit` sur fond sombre, `icone` pour favicon et appli. Ne pas l'enrichir, le remplir ni l'agrandir en illustration.
+5. **Le logo reste petit et filaire.** Une arche abrite une montagne et la tour Perret, à gauche. `arche` à partir de 90 px environ, `arche-simple` en dessous, `-nuit` sur fond sombre, `icone` pour favicon et appli. Ne pas l'enrichir, le remplir ni l'agrandir en illustration.
 6. **Jour et nuit** sont tous les deux obligatoires pour un écran. Un document papier est toujours clair.
 7. Une graduation d'altimètre peut servir d'échelle (cadran, frise), si elle mesure vraiment quelque chose.
 
