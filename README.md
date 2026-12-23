@@ -59,7 +59,7 @@ Une couleur se change donc à un seul endroit, et tout le reste suit.
 ## Installer
 
 - **Home Assistant** : copier `homeassistant/charte-glacier.yaml` dans `config/themes/`, lancer l'action `frontend.reload_themes`, puis choisir « Charte Glacier » dans le profil. Le thème fournit aussi les couleurs nommées (`red-color`, `rgb-red` pour Mushroom) et des variables `carte-*` pour les cartes personnalisées.
-- **VS Code** : `cd themes/vscode && npx @vscode/vsce package --allow-missing-repository --skip-license`, puis Extensions > … > Installer depuis un VSIX.
+- **VS Code** : `cd themes/vscode && npx @vscode/vsce package --allow-missing-repository`, puis Extensions > … > Installer depuis un VSIX.
 - **iTerm2** : ouvrir le fichier `.itermcolors`. **Ghostty** : inclure le fichier `.ghostty` avec `config-file`.
 - **Chrome** : `chrome://extensions`, mode développeur, charger `themes/chrome`.
 - **Jellyfin** : coller `themes/jellyfin/charte.css` dans le CSS personnalisé du tableau de bord. Client web seulement.
@@ -70,3 +70,7 @@ Une couleur se change donc à un seul endroit, et tout le reste suit.
 - **Skill** : `ln -s "$PWD/skills/charte-perso" ~/.claude/skills/charte-perso`
 
 Jost doit être installée sur la machine pour les outils hors navigateur. À défaut, Futura ou une police sans empattement prend le relais.
+
+## Licence
+
+Tous droits réservés. Ce dépôt est public pour consultation seulement : ni copie, ni réutilisation, ni œuvre dérivée, ni entraînement d'IA sans accord écrit. Détails dans [LICENSE](LICENSE).
