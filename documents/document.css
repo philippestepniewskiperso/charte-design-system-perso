@@ -16,8 +16,8 @@ body { background: var(--surface); font-size: 12pt; line-height: 1.42; }
 .colonnes { display: grid; grid-template-columns: 1fr 50mm; gap: 12mm; flex: 1; }
 /* Échelle d'altimètre : un grand trait tous les 5, repère orange sur le poste actuel. */
 .parcours { position: relative; margin-top: 12px; padding-left: 42px; display: flex; flex-direction: column; gap: 9mm; }
-.parcours::before { content: ""; position: absolute; left: 0; top: 8px; bottom: 0; width: 16px;
-  background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='16' height='50'><path d='M0 1H16' stroke='%2317262c' stroke-width='1.5'/><path d='M0 11H9M0 21H9M0 31H9M0 41H9' stroke='%23a9c0c8'/></svg>") repeat-y; }
+.echelle { position: absolute; left: 0; top: 8px; bottom: 0; width: 16px; overflow: hidden; }
+.echelle img { display: block; }
 .parcours::after { content: ""; position: absolute; left: 0; top: 7px; width: 22px; height: 4px; background: var(--accent); }
 .parcours p { margin-top: 4px; }
 .cote { display: flex; flex-direction: column; gap: 8mm; }
