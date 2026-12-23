@@ -275,6 +275,22 @@ html, body, #page_wrapper {{ font-family: {T['police']}; background-color: {N['f
 """)
 
 
+# ---------------------------------------------------------------- palette du README
+def palette():
+    cles, l, h = ("fond", "surface", "filet", "roche", "trait", "texte", "accent"), 112, 72
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{l * len(cles)}" height="232" font-family="Jost, Futura, \'Century Gothic\', sans-serif">']
+    for r, c in enumerate((J, N)):
+        y = r * 116
+        out.append(f'<rect y="{y}" width="{l * len(cles)}" height="116" fill="{c["fond"]}"/>')
+        for i, k in enumerate(cles):
+            x = i * l
+            cadre = f'x="{x + .5}" y="{y + .5}" width="{l - 1}" height="{h - 1}" stroke="{c["filet"]}"' if k == "fond" else f'x="{x}" y="{y}" width="{l}" height="{h}"'
+            out += [f'<rect {cadre} fill="{c[k]}"/>',
+                    f'<text x="{x + 12}" y="{y + h + 20}" font-size="13" fill="{c["texte"]}">{k}</text>',
+                    f'<text x="{x + 12}" y="{y + h + 37}" font-size="12" font-family="Menlo, monospace" fill="{c["texte2"]}">{c[k]}</text>']
+    ecrire("captures/palette.svg", "\n".join(out + ["</svg>"]))
+
+
 # ---------------------------------------------------------------- fonds d'écran
 def fonds():
     chrome = next((c for c in ("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", shutil.which("google-chrome"), shutil.which("chromium")) if c and Path(c).exists()), None)
@@ -294,7 +310,7 @@ def fonds():
 
 if __name__ == "__main__":
     verifier()
-    for etape in (logos, web, homeassistant, vscode, terminal, divers):
+    for etape in (logos, web, homeassistant, vscode, terminal, divers, palette):
         etape()
     if "--fonds" in sys.argv:
         fonds()

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="784" height="232" font-family="Jost, Futura, 'Century Gothic', sans-serif">
+<rect y="0" width="784" height="116" fill="#eef4f6"/>
+<rect x="0.5" y="0.5" width="111" height="71" stroke="#a9c0c8" fill="#eef4f6"/>
+<text x="12" y="92" font-size="13" fill="#17262c">fond</text>
+<text x="12" y="109" font-size="12" font-family="Menlo, monospace" fill="#4d6771">#eef4f6</text>
+<rect x="112" y="0" width="112" height="72" fill="#cfdfe4"/>
+<text x="124" y="92" font-size="13" fill="#17262c">surface</text>
+<text x="124" y="109" font-size="12" font-family="Menlo, monospace" fill="#4d6771">#cfdfe4</text>
+<rect x="224" y="0" width="112" height="72" fill="#a9c0c8"/>
+<text x="236" y="92" font-size="13" fill="#17262c">filet</text>
+<text x="236" y="109" font-size="12" font-family="Menlo, monospace" fill="#4d6771">#a9c0c8</text>
+<rect x="336" y="0" width="112" height="72" fill="#7d98a1"/>
+<text x="348" y="92" font-size="13" fill="#17262c">roche</text>
+<text x="348" y="109" font-size="12" font-family="Menlo, monospace" fill="#4d6771">#7d98a1</text>
+<rect x="448" y="0" width="112" height="72" fill="#36505a"/>
+<text x="460" y="92" font-size="13" fill="#17262c">trait</text>
+<text x="460" y="109" font-size="12" font-family="Menlo, monospace" fill="#4d6771">#36505a</text>
+<rect x="560" y="0" width="112" height="72" fill="#17262c"/>
+<text x="572" y="92" font-size="13" fill="#17262c">texte</text>
+<text x="572" y="109" font-size="12" font-family="Menlo, monospace" fill="#4d6771">#17262c</text>
+<rect x="672" y="0" width="112" height="72" fill="#ff6b3d"/>
+<text x="684" y="92" font-size="13" fill="#17262c">accent</text>
+<text x="684" y="109" font-size="12" font-family="Menlo, monospace" fill="#4d6771">#ff6b3d</text>
+<rect y="116" width="784" height="116" fill="#0f1a1f"/>
+<rect x="0.5" y="116.5" width="111" height="71" stroke="#36505a" fill="#0f1a1f"/>
+<text x="12" y="208" font-size="13" fill="#eef4f6">fond</text>
+<text x="12" y="225" font-size="12" font-family="Menlo, monospace" fill="#a9c0c8">#0f1a1f</text>
+<rect x="112" y="116" width="112" height="72" fill="#23373f"/>
+<text x="124" y="208" font-size="13" fill="#eef4f6">surface</text>
+<text x="124" y="225" font-size="12" font-family="Menlo, monospace" fill="#a9c0c8">#23373f</text>
+<rect x="224" y="116" width="112" height="72" fill="#36505a"/>
+<text x="236" y="208" font-size="13" fill="#eef4f6">filet</text>
+<text x="236" y="225" font-size="12" font-family="Menlo, monospace" fill="#a9c0c8">#36505a</text>
+<rect x="336" y="116" width="112" height="72" fill="#7d98a1"/>
+<text x="348" y="208" font-size="13" fill="#eef4f6">roche</text>
+<text x="348" y="225" font-size="12" font-family="Menlo, monospace" fill="#a9c0c8">#7d98a1</text>
+<rect x="448" y="116" width="112" height="72" fill="#a9c0c8"/>
+<text x="460" y="208" font-size="13" fill="#eef4f6">trait</text>
+<text x="460" y="225" font-size="12" font-family="Menlo, monospace" fill="#a9c0c8">#a9c0c8</text>
+<rect x="560" y="116" width="112" height="72" fill="#eef4f6"/>
+<text x="572" y="208" font-size="13" fill="#eef4f6">texte</text>
+<text x="572" y="225" font-size="12" font-family="Menlo, monospace" fill="#a9c0c8">#eef4f6</text>
+<rect x="672" y="116" width="112" height="72" fill="#ff6b3d"/>
+<text x="684" y="208" font-size="13" fill="#eef4f6">accent</text>
+<text x="684" y="225" font-size="12" font-family="Menlo, monospace" fill="#a9c0c8">#ff6b3d</text>
+</svg>
